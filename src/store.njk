@@ -29,9 +29,9 @@ eleventyComputed:
 </script>
 {% endif %}
 
-<meta name="description" content="{{ store.name_full_en }} — Halal wagyu ramen courses in {{ store.city }}, Osaka.">
+<meta name="description" content="{{ store.name_full_en }} — Halal wagyu ramen in {{ store.city }}, Osaka.">
 <meta property="og:title" content="{{ store.name_short }} · {{ store.city }}">
-<meta property="og:description" content="Halal wagyu ramen courses in {{ store.city }}, Osaka.">
+<meta property="og:description" content="Halal wagyu ramen in {{ store.city }}, Osaka.">
 <meta property="og:type" content="restaurant">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -961,6 +961,7 @@ footer p { font-size: 12px; opacity: 0.7; line-height: 1.7; }
     </div>
   </section>
 
+  <template data-hidden="course">
   <!-- MENU -->
   <section class="menu" id="menu">
     <div class="container">
@@ -986,6 +987,7 @@ footer p { font-size: 12px; opacity: 0.7; line-height: 1.7; }
       </div>
     </div>
   </section>
+  </template>
 
   <!-- HALAL -->
   <section class="halal" id="halal">
